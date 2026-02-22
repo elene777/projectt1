@@ -1,0 +1,37 @@
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.container{
+    padding: 30px;
+    text-align: center;
+    width: 200px;
+    background-color:hsl(0, 0%, 12%) ;
+}
+
+.container img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.container .text{
+    color:  hsl(0, 0%, 100%);
+}
+
+.container .info{
+    color: hsl(75, 94%, 57%);
+} 
+.container button{
+    width: 190px;
+    color: white;
+    background-color:hsl(0, 0%, 20%);
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+    margin: 5px;
+}
